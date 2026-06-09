@@ -1,0 +1,33 @@
+# Ignore source files
+src/
+examples/
+docs/
+tests/
+__tests__/
+*.test.ts
+*.spec.ts
+
+# Ignore config files
+.vite/
+.eslintrc.cjs
+.prettierrc
+.stylelintrc
+
+# Ignore development files
+.commitlintrc.js
+.cz-config.js
+
+# Ignore editor files
+.editorconfig
+.vscode/
+.idea/
+
+# Ignore build artifacts that shouldn't be published
+*.tsbuildinfo
+coverage/
+.eslintcache
+.nyc_output/
+
+# Keep dist files for npm distribution
+!dist/
+!lib/
